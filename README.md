@@ -45,7 +45,6 @@ alu_project/
 ## ⚙️ Tools Used
 
 * Icarus Verilog (iverilog)
-* GTKWave (for waveform viewing)
 * macOS Terminal
 
 ---
@@ -81,7 +80,6 @@ A=10 B=5 sel=011 Y=15
 
 * Add more operations (shift, multiply, divide)
 * Include overflow detection
-* Generate waveform output using GTKWave
 * Parameterize bit-width
 
 ---
